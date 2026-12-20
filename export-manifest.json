@@ -1,5 +1,5 @@
 {
-  "content_sha256": "0517756ea5e3286f470814f28a562a888b6de3f8f953850de897789af7969886",
+  "content_sha256": "6a2512de702e6f644aedf7d5886c7b6c0ea1d04c5283e2dd94a9c6a39bc3f672",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -52,7 +52,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "143105b8933158af6b17527dd489eb4a936a38242fa912823cd27337d549d6f2",
+      "sha256": "0dfae82f7a5ecd9b43f1c3c3e870fc4e8981cf539a6db96ec6023d5509c805f8",
       "source_blob": null
     },
     {
@@ -146,13 +146,13 @@
       "source_blob": "9ab8f4962d5dc2b67073318ea495ab770d4019cd"
     },
     {
-      "bytes": 153829,
+      "bytes": 151385,
       "mode": "100644",
       "path": "visual_proof/pages/page-1.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "2f3d203cfa156d30417393986f3c49c0835c1f7d83fa6e3a4ebf1f2777119796",
-      "source_blob": "f83eab2ef3d2917c4982aa235a5bf816915c302a"
+      "sha256": "ba83c0fec88eaf19b2da38e14918ba5ce7168da668a71ac8b545af85207ed6e4",
+      "source_blob": "5118378443ad62c102b1de9b448f3d33a37380ef"
     },
     {
       "bytes": 303830,
@@ -218,22 +218,22 @@
       "source_blob": "b8e18e4b2de2dfd8df2a923c0d3e70a0ccd507d8"
     },
     {
-      "bytes": 710857,
+      "bytes": 710836,
       "mode": "100644",
       "path": "visual_proof/survival.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "a43305d888146eaecb9bc372800592a0c2a2f8052294c9991b99f11fd89da2a9",
-      "source_blob": "d7774be5e23ee7c805196a796b78e4d537aff576"
+      "sha256": "2bf0c56b5a1d195bc2a03bbc894e72589742c48b2df1c6bd5438cd371adb0e2f",
+      "source_blob": "33d565b37c16bc34521326dabeb74b31d4261bfb"
     },
     {
-      "bytes": 22711,
+      "bytes": 22743,
       "mode": "100644",
       "path": "visual_proof/survival.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "d6198b48a11fe2de99651efbcf46338315502d6bd86dfa2bc1b64f2f0768fe8b",
-      "source_blob": "3a668f952426b0aa61409686c00c18b58643a083"
+      "sha256": "a34cf4aaac10ea4d12cad1e656e717196582124bfd1f51a39bc408e67c13afba",
+      "source_blob": "444e93ed316d54f4fe7fe4f236f34e717692bc6f"
     }
   ],
   "github": "tavisrudd/weighted-sphere-moments",
